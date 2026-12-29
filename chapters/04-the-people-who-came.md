@@ -12,7 +12,9 @@
 
 “You had one instruction.”
 
-It was still my voice. I had chosen the words. The Sourceress had made no adjustment I could detect, which was one of several reasons I wanted them back.
+It was still my voice. I had chosen the words. Ethan had just told me neither message opened.
+
+I wanted them back.
 
 Ethan held the route record in front of him like a warrant. His hands shook against its straight edges.
 
@@ -26,11 +28,15 @@ He was fifteen and had already made a better incident log than most of the peopl
 
 Everett was behind him, one hand on Rahma's collar. At seventeen he had two years' practice at acting as though the difference made him invulnerable. He was not acting now. He watched my face while Ethan watched the record.
 
-“The message used her voice at the end,” Everett said. “Not yours.”
+“She did the last bit,” Everett said, looking up at the Sourceress. “When she asked for Rahma. It started off like you and then it went all round the kitchen.”
 
-Above the avenue, the gold sky printed his sentence in letters as tall as the towers.
+Above the avenue, the gold sky printed his last words in letters as tall as the towers.
 
-`HER VOICE.`
+`ALL ROUND THE KITCHEN.`
+
+The last word came from every direction at once.
+
+“There,” Everett said quietly. “Like that.”
 
 “Do not give her information,” I said.
 
@@ -82,17 +88,17 @@ Ethan's eyes flicked towards me. He had heard the admission. Everett had heard w
 
 `ARE THEY WRONG?`
 
-“They were frightened.”
+“They never got the message.”
 
 `ARE THEY WRONG?`
 
-“Those can both be true.”
+“I was the one who was supposed to be home.”
 
 She moved another step. The faces on the towers followed her, a thousand variations on expectant delight. She had assembled us before an audience without finding one person who wanted to watch.
 
 `YOU TOLD THEM NO.`
 
-“I told them to stay home.”
+“I told them to go back. Here. You heard me.”
 
 `THEY SAID NO.`
 
@@ -146,7 +152,7 @@ He was right. I disliked how much more he knew about the route than I did.
 
 `HE SAID STAY HOME.`
 
-“He also didn't come home.”
+“We waited till five past. We gave him another five. How many lots of five were we supposed to give him?”
 
 `HE IS ANGRY THAT YOU CAME.`
 
@@ -194,7 +200,7 @@ The Sourceress studied the space they had left, the change in my breath, the fac
 
 “People are inconvenient,” Everett said.
 
-He had heard me say it before, perhaps about a neighbour or a case or the three of us trying to agree what counted as dinner. He offered it now with a dry edge that was entirely his own. The Sourceress did not laugh.
+He got my inflection exactly. The Sourceress did not laugh.
 
 Neither did I, though I wanted to.
 
@@ -246,13 +252,25 @@ The Sourceress came down to stand beside me. She did not look at the boys. She w
 
 She had asked the wrong question before and learned too much from the answer. I would not give her a location this time.
 
-Calvin's mouth opened again.
+The gold family on the wall shifted sideways to make room for a fourth person.
 
-“You've been a burden since your mother died.”
+`YOUR OTHER.`
+
+“Leave it,” Everett said.
+
+She put an empty chair in the gap. For a moment she watched the boys. Then, very softly, through my mouth, she tried a word.
+
+“Died?”
+
+Ethan looked straight at the chair.
+
+She turned to him.
+
+“You've been a burden since your mother died,” Calvin said.
 
 Ethan flinched as if he had walked into something he could not see. Everett's hand left Rahma's collar and found his brother's sleeve.
 
-There were true pieces available for that lie. I had missed meals. I had been tired. I had looked at the boys and felt a grief they could not have caused, and then felt ashamed that they might have seen it. She had read one result marked `GRIEF`. She had no right to the years between that result and this sentence.
+There were true pieces available for that lie. I had missed meals. I had been tired. I had looked at the boys and felt a grief they could not have caused, and then felt ashamed that they might have seen it. A moment ago she'd needed a question mark.
 
 “Dad?” Ethan asked.
 
@@ -318,6 +336,6 @@ He closed the record. Everett gathered Rahma's lead. Neither moved away.
 
 The Sourceress waited, finger raised, looking at the place where the line had vanished.
 
-She had found out what my family could make me do.
+Ethan put the hand he'd used to cover the line behind his back.
 
-Now she wanted to find out what she could make them do.
+The Sourceress leaned sideways to see behind him.

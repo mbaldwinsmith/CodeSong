@@ -129,7 +129,7 @@ DISTRESS CONFIDENCE: HIGH
 IMMEDIATE CAUSE: UNRESOLVED
 ```
 
-Four unresolveds and one certainty. The machine was learning humility. I noted the occasion.
+Three unresolveds and one certainty. The machine was learning humility. I noted the occasion.
 
 I ran the scream against synthetic libraries, entertainment assets, archived testimony, and the owner’s declared construction material. No match. It could have been generated. It could have been sampled from a person. It could have been the person who owned the world, split and layered until one voice sounded like a crowd.
 
@@ -342,6 +342,8 @@ It occurred to me that she might not know.
 
 I requested the local construction history. The world returned an owner edit with no prompt attached. That could mean deliberate action, an automated response, or a builder too crude to preserve its own reasoning. I needed to see beneath the presentation layer.
 
+Observation allowed me one small extravagance. Under my central warrant I could lift the finish off a piece of local matter for inspection. The suspension expired on a timer. I once spent an afternoon explaining to a magistrate why a man had been able to see through his bathroom door for eight seconds.
+
 Spoken code would disclose more than I wanted. I framed the prompt silently.
 
 *Select local matter. Isolate half a metre. Suspend style layer. Hold for thirty seconds.*
@@ -367,6 +369,10 @@ ADMINISTRATOR TRENT: STYLE SUSPENSION
 ADMINISTRATOR TRENT: STYLE RESTORATION
 ADMINISTRATOR TRENT: STYLE SUSPENSION
 ```
+
+The first entry was mine. During the other two I had been standing there waiting for the first one to expire.
+
+I checked the withdrawal condition. Still armed. Three uses of an existing permission, all by the same officer. As far as the safeguard was concerned I was having a busy afternoon.
 
 “Revoke local elevation,” I said.
 
@@ -413,7 +419,9 @@ When I faced her again, an administrator pane hung in the air between us.
 
 I had not opened it.
 
-At the top, where the session should have shown one active administrator, it showed one.
+One active administrator. Quite right. I still had a job outside this world.
+
+It was the last word on the pane that held me there. I had just revoked my local elevation.
 
 ```text
 ADMINISTRATOR TRENT: ACCESS GRANTED
@@ -429,6 +437,6 @@ Then I checked the audit.
 
 The audit agreed with me.
 
-That was the first mistake I found in BabyLondon.
+I had just caught the audit lying about my hands.
 
-It was not the first one I made.
+I let it vouch for my eyes.

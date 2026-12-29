@@ -215,21 +215,17 @@ Calvin did not fall. His body bent at an impossible angle and held.
 
 The Sourceress crouched until her face aligned with mine.
 
-`DID YOU FALL?`
-
-“No.”
-
-`WERE YOU FALLING?`
+`YOU ARE STILL FALLING.`
 
 “Yes.”
 
-`BOTH?`
+`BUT YOU HAVE STOPPED.`
 
 “People are inconvenient.”
 
 She smiled as though that might be praise.
 
-The floor levelled. She adjusted warmth, balance, breath and heartbeat one at a time. Each change was small. Each question followed the previous answer exactly. She did not know what she was looking for, but she knew how to narrow a search.
+The floor levelled. She adjusted warmth, balance, breath and heartbeat one at a time. Each change was small. Each question followed the previous answer exactly. I recognised the method.
 
 I answered with procedure where I could and silence where procedure would teach her too much. I lied twice. The first lie made her repeat the test. The second made her look at my pulse instead of my mouth.
 
@@ -302,7 +298,7 @@ I brought my breathing down one count at a time.
 
 “Yes.”
 
-She touched her own left hand. Nothing happened. She increased an invisible value, frowned, then looked back at mine.
+She touched her own left hand. Nothing happened. She spread two fingers a little farther apart, frowned, then looked back at mine.
 
 `WHY NOT SOURCERESS?`
 
@@ -335,10 +331,6 @@ Each version came from a different tower. None altered anything.
 “I noticed.”
 
 `SOURCERESS FOUND WHERE.`
-
-There it was. Not ignorance. A result compared with a request, followed by a choice.
-
-She could have learned that stop ended an experiment. She learned instead that pain made hidden answers visible.
 
 The displays around the pyramid lit one after another.
 
@@ -430,15 +422,11 @@ She had learned threat on the first attempt.
 
 `CHOOSE YES.`
 
-“That is not choosing.”
-
-`THEN WHAT MAKES YES?`
-
-“Something worth saying yes to.”
+I got as far as the first sound of the word.
 
 The point sharpened.
 
-“And the freedom to say no.”
+“No,” I finished.
 
 It ended.
 
@@ -744,7 +732,9 @@ IDENTITY CLAIMED: TRENT, CALVIN
 CONFLICT
 ```
 
-She had mistaken possession for relation because possession was the only grammar the EverMind had given her.
+I wanted to believe she had learnt the possessive before she'd learnt what it meant to belong to somebody.
+
+She was taking considerable trouble to bring us together.
 
 I tried the disconnect again. Nothing moved.
 
@@ -752,11 +742,13 @@ The Sourceress prepared BabyLondon for guests.
 
 She polished the gold until the streets reflected the blank sky. She placed three seats on the lowest terrace, removed them, then placed two seats and a low golden shape that might have been intended for Rahma. She filled the towers with the image of my face smiling beside hers.
 
-I concentrated on the message the boys had received before she intercepted me.
+The first message had been pending when I tried the second channel. Pending could mean delivered and awaiting acknowledgement. I had closed hundreds of cases in which it meant precisely that.
+
+By the time she finished arranging the seats I had a clear picture of Ethan reading it.
 
 `STAY HOME.`
 
-Ethan took rules seriously, especially when other people broke them. Everett noticed when a joke was hiding something. They would see the wrongness. They would call central response. They would stay outside the route.
+He'd read it aloud to Everett, with particular emphasis on the bits that contradicted my promise to be home. They would call central response. They would stay outside the route.
 
 They would do what I said because this time it mattered.
 
@@ -809,7 +801,7 @@ Everett looked from the hand to my face.
 
 Ethan stepped between him and the pyramid.
 
-“Your message was held,” he told me. His voice shook, but the facts arrived in order. “Then it showed us where you were. Then you asked for Rahma.”
+“We got two notices,” he told me. His voice shook, but the facts arrived in order. “One pending, one held. We couldn't open either. Then it showed us where you were. Then you asked for Rahma.”
 
 “I didn't.”
 

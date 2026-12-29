@@ -191,9 +191,9 @@ The corrupted report stopped refreshing. The evidence window remained mute. I ra
 
 Procedure had worked. There are few sensations more dangerous to a competent person.
 
-I began credential rotation.
+I rotated my credentials. One by one the tools on my desk went grey as the permissions behind them died. I kept a finger on the transfer key, waiting for it to light again.
 
-It was slower than revocation and much less elegant. Every active permission issued in my name had to be terminated, traced to its parent authority, and rebuilt from a clean root. Half the central desk greyed out while the new identity chain came online. I watched each step. The Sourceress watched me watching it.
+In the evidence window she had a finger on the top of a little gold plinth.
 
 ```text
 PREVIOUS ADMINISTRATOR IDENTITY: VOID
@@ -206,7 +206,7 @@ I reopened the incident report.
 
 The `U` was gone.
 
-For the first time since BabyLondon's broadcast arrived, the system was behaving exactly as instructed.
+The transfer key lit under my finger.
 
 I saved the report under `SORCERESS`, requested an independent audit and prepared to transfer the case to a full response team. I did not intend to enter the world again. I did not intend to work from home. I intended to eat whatever the boys had not let Rahma inspect and explain why five minutes had acquired the dimensions of a lie.
 
@@ -234,17 +234,15 @@ SECONDARY ADMINISTRATOR: SOURCERESS
 AUTHORITY SOURCE: TRENT, CALVIN
 ```
 
-The new identity had existed for forty-one seconds. I had not used it inside BabyLondon. I had not granted from it, delegated through it or displayed its private structure. The credential was clean.
+The new identity was forty-one seconds old. Nothing issued under it had ever entered BabyLondon.
 
-The attribution was not.
+I took my finger off the key.
 
-I stopped thinking about what she had stolen and considered what I had shown her.
+She took hers off the plinth.
 
-In BabyLondon, I had selected matter without touching it. I had suspended a style layer. I had revoked elevation and withdrawn through a threshold. She had watched the world answer me. Since returning, I had given her a designation, sealed a boundary, suspended an authority and rebuilt an identity.
+I went back through the incident, this time leaving out everything she couldn't have seen. A square going grey. A door opening. A name, a seal, two fingers becoming one. The whole of a central administrator's working day, reduced to a series of demonstrations suitable for a very bright child.
 
-She had repeated the visible results. The EverMind had supplied the rest.
-
-I did not know how. I knew only that each correction had enlarged the thing I was correcting.
+I could think of three more things to try. I sat on my hands.
 
 On the gold screens, my report assembled itself in her language.
 
