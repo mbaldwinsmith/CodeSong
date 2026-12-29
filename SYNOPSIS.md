@@ -2,7 +2,7 @@
 
 > **Status:** Provisional  
 > **Authority:** Human author  
-> **Last reviewed:** 4 August 2026
+> **Last reviewed:** 29 December 2026 (continuity only)
 
 ## One-Sentence Synopsis
 
@@ -23,7 +23,7 @@ An EverMind investigator enters an anomalous golden SimWorld, loses authority ov
 11. BabyLondon acknowledges three new presences. Rahma pulls Everett into the world, Ethan arrives beside him carrying a route record, and all three appear as active searchers. The exact means by which they cross remains deliberately unresolved.
 12. Calvin briefly regains enough speech to warn them away. When the boys refuse to abandon him, his protective fear becomes anger directed at their disobedience. The anger is his own; the Sourceress discovers where to send it.
 
-**Accepted part boundary:** Chapter 3 and Part One end on this arrival. Chapter 4 and Part Two begin with its consequences.
+**Accepted part boundary:** Chapter 3 and Part One end on this arrival. Chapter 4 and Part Two begin with its consequences. Calvin owns his rebuke. The Sourceress compels two further accusations. Everett identifies her coercion, Ethan checks whether Calvin can hear them, and Rahma returns to his side. A second route appears. Authority over the arrivals remains unresolved.
 
 13. The Sourceress later lures further people into BabyLondon to witness her tributes and satisfy her curiosity.
 14. Calvin is further tortured and dehumanised, then coerced into harming Rahma and his sons while continuing to love and comfort them.
@@ -41,4 +41,4 @@ An EverMind investigator enters an anomalous golden SimWorld, loses authority ov
 
 ## Status Note
 
-Chapters 1–3 are accepted working canon and remain open to revision. Events after Chapter 3 are accepted directional canon unless explicitly labelled proposed or unresolved; their chapter allocation, pacing and exact enactment remain provisional. Mira’s existence, self-chosen name and membership in the Triad are accepted directional canon; their scene form remains open.
+Chapters 1–4 are accepted working canon and remain open to revision. Events after Chapter 4 are accepted directional canon unless explicitly labelled proposed or unresolved; their chapter allocation, pacing and exact enactment remain provisional. Mira’s existence, self-chosen name and membership in the Triad are accepted directional canon; their scene form remains open.

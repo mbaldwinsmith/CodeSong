@@ -2,7 +2,7 @@
 
 > **Status:** Provisional  
 > **Authority:** Human author  
-> **Last reviewed:** 3 August 2026
+> **Last reviewed:** 29 December 2026 (continuity only)
 
 ## Core Statement
 
@@ -95,7 +95,6 @@ The reader should experience:
 - Is CodeSong the final title?
 - What length and form best suit the story? The current preference leans shorter, but no target is fixed.
 - Does the provisional three-part architecture survive further discovery?
-- How old are Ethan and Everett, and which is older?
 - How are later arrivals drawn into BabyLondon at the level of observable story action?
 - What survives of Calvin’s prior self after he accepts the offer of the Chorus?
 - What does the Sourceress’s latent distributed consciousness experience after she relinquishes embodied agency?

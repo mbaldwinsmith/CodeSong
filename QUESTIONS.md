@@ -2,20 +2,19 @@
 
 > **Status:** In development  
 > **Authority:** Human author  
-> **Last reviewed:** 4 August 2026
+> **Last reviewed:** 29 December 2026 (continuity only)
 
 Questions belong here when answering them would materially affect the story. Unknowns need not be solved merely because a document has a heading.
 
 ## Story Form
 
-- Does the provisional three-part architecture remain useful after Chapter 3?
+- Does the provisional three-part architecture remain useful after Chapter 4?
 - Does the finished story become a novella, a short novel or another form?
-- What is the dramatic boundary of the first scene after the family’s arrival?
+- Which choice by the family should end the scene following the unresolved authority field?
 
 ## Character
 
-- How old are Ethan and Everett, and which is older?
-- How do Ethan and Everett process Calvin’s shouted anger differently after their active-searcher introduction?
+- How will each brother distinguish the rebuke Calvin chose from the accusations he was forced to make?
 - What first triggers a Miriam memory fragment in Calvin?
 - What does Calvin’s pre-incident unbelief look like in practice beyond taking the boys to church?
 - When and how does Mira choose her name after Calvin refuses to recognise her as Miriam?
@@ -33,7 +32,7 @@ Questions belong here when answering them would materially affect the story. Unk
 
 ## Perspective
 
-- How does sustained compromised narration evolve once Calvin’s anger becomes the Sourceress’s next input?
+- How much can the boys infer about agency without access to Calvin’s narration?
 - What page form best carries the Jesus Prayer when prose fragments?
 - When does the first threatening `we` appear?
 - How are distinct voices identified once choral narration begins?
@@ -55,7 +54,7 @@ Questions belong here when answering them would materially affect the story. Unk
 
 ## Plot Causality
 
-- How does the Sourceress turn Calvin’s justified fear and anger at the boys’ arrival against them?
+- What did each boy receive of the stay-home warning, and what can Calvin verify?
 - At what point does recruitment for BabyLondon begin, and what makes people consent to enter?
 - What brings Ethan, Everett and Mira into deliberate musical collaboration?
 - What changes the attempted tribute song into genuine music?
