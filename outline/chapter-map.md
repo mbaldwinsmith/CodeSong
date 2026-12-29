@@ -15,4 +15,4 @@ Only drafted chapters receive chapter numbers. Later accepted beats remain in th
 
 ## Part Two
 
-Chapter 4 opens Part Two. See [D-026](../DECISIONS.md) and the [unapproved scene options](../reviews/next-movement.md). The fulfilled [Chapter 3 plan](chapter-3-plan.md) is retained as development history.
+Chapter 4 opens Part Two. See [D-026](../DECISIONS.md) and the [selected direction and alternatives](../reviews/next-movement.md). The fulfilled [Chapter 3 plan](chapter-3-plan.md) is retained as development history.

@@ -1,0 +1,1 @@
+The revised Chapter 4 line resolves the mismatch. Calvin remembers her hand closing as the pane vanished in Chapter 1, without claiming that she raised one finger then. Scores unchanged. Chapter 4 remains 10/10 and the overall assessment remains 9/10.

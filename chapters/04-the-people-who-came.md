@@ -3,12 +3,13 @@
 > **Status:** Accepted working canon, open to revision  
 > **Perspective state:** Compromised Calvin  
 > **Authority:** Human author  
-> **Last reviewed:** 26 September 2026  
+> **Previous review:** 26 September 2026  
+> **Polyphonic revision:** 29 December 2026 · Author-approved directions A1, B1, C and D · [Review record](../reviews/round-3/README.md)
 > **Continuity:** Begins immediately after Chapter 3. Everett is seventeen; Ethan is fifteen.
 
 ## Draft
 
-> **Draft provenance:** Initial AI-generated draft accepted by the human author as working canon without further revision. The chapter remains open to later editing.
+> **Draft provenance:** Original AI-generated draft accepted as working canon before this revision. The chapter remains open to later editing.
 
 “You had one instruction.”
 
@@ -74,7 +75,7 @@ Ethan opened it. The diagram extended past his hands, a pale line descending int
 
 He gave me the look reserved for fathers who have forgotten what their sons are good at. It lasted only a moment. Then he made a second copy.
 
-The Sourceress came down one step from the summit.
+The Sourceress climbed two steps of the pyramid and turned to face us.
 
 `THEY CAME WHEN YOU SAID STAY.`
 
@@ -94,7 +95,7 @@ Ethan's eyes flicked towards me. He had heard the admission. Everett had heard w
 
 “I was the one who was supposed to be home.”
 
-She moved another step. The faces on the towers followed her, a thousand variations on expectant delight. She had assembled us before an audience without finding one person who wanted to watch.
+She came down one step. The faces on the towers followed her, a thousand variations on expectant delight.
 
 `YOU TOLD THEM NO.`
 
@@ -240,7 +241,7 @@ Ethan's face closed. Everett stared at my mouth.
 
 He said it quickly enough to be a defence, not calmly enough to be a conclusion.
 
-The Sourceress came down to stand beside me. She did not look at the boys. She watched the change in my pulse.
+The Sourceress stepped down beside me. She did not look at the boys. She watched the change in my pulse.
 
 `DID THAT HURT CALVIN?`
 
@@ -264,6 +265,10 @@ She put an empty chair in the gap. For a moment she watched the boys. Then, very
 
 Ethan looked straight at the chair.
 
+“Leave Mum out of it,” he said.
+
+His thumb caught the edge of the record. The route jerked sideways.
+
 She turned to him.
 
 “You've been a burden since your mother died,” Calvin said.
@@ -286,7 +291,7 @@ Everett said, “You made him say it.”
 
 His voice shook on *that*. He was angry too. I had no way of telling him he had earned the right.
 
-Ethan looked down at the record. He wiped a hand across his eyes, then enlarged the route again, although he already knew where it ended. Work was a thing we had taught each other to do when feeling threatened to swallow the room.
+Ethan looked down at the record. He wiped a hand across his eyes, then enlarged the route again, although he already knew where it ended.
 
 “Can you hear us inside?” he asked me.
 
@@ -328,7 +333,7 @@ The boundary event returned across the sky. Below it, another field opened and r
 AUTHORITY: UNRESOLVED
 ```
 
-She raised one finger towards it, as she had towards my administrator pane on the day we met.
+She raised one finger towards it. I remembered her hand closing on the administrator pane by the wall.
 
 “Don't show her anything,” I told Ethan.
 

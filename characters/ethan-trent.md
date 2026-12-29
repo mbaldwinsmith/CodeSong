@@ -2,7 +2,7 @@
 
 > **Status:** In development  
 > **Authority:** Human author  
-> **Last reviewed:** 26 September 2026
+> **Last reviewed:** 29 December 2026 (opening continuity)
 
 ## Role in the Story
 
@@ -15,7 +15,7 @@ Son of Calvin and Miriam; brother of Everett; practising Eastern Catholic child;
 - Enforces Calvin’s nineteen-hundred dinner hard stop in Chapter 2.
 - Enters BabyLondon looking for Calvin, carrying a route record and arriving beside Everett rather than behind him.
 - Steps protectively between Everett and the pyramid.
-- Explains the held and altered message in factual sequence and refuses to leave Calvin behind.
+- Distinguishes the two unopened notices from the later lure and refuses to leave Calvin behind.
 - Obeys Calvin’s first freely effective instruction in BabyLondon by stopping, but rejects the command to abandon him.
 - Brings Rahma with Everett to comfort Calvin.
 - Becomes the third or fourth tortured soul in BabyLondon, after Calvin and Rahma.

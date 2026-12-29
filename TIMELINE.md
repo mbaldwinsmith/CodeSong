@@ -2,9 +2,9 @@
 
 > **Status:** Provisional  
 > **Authority:** Human author  
-> **Last reviewed:** 4 August 2026
+> **Last reviewed:** 29 December 2026 (opening continuity)
 
-No calendar dates or precise durations have been established. This file records only relative sequence.
+The family measures the missed dinner in five-minute intervals. The relationship between physical and EverMind time remains open. This file records only relative sequence.
 
 ## Before BabyLondon
 
@@ -23,20 +23,22 @@ No calendar dates or precise durations have been established. This file records 
 10. She learns from his use of code and administrator authority.
 11. Calvin returns to his central workspace and names her; she changes `SORCERESS` to `SOURCERESS` and adopts it.
 12. Calvin seals BabyLondon, but her authority operates beyond its boundary.
-13. She revokes his access, seals his workspace and stops his hand from reaching the disconnect.
+13. Calvin sends a warning twice. The first attempt remains pending and the second is held. Neither opens for the boys. She revokes his access, seals his workspace and stops his hand from reaching the disconnect.
 14. The Sourceress experimentally brings Calvin’s preserved central workspace within BabyLondon. Whether she moves him, moves the world or changes a containing classification remains unexplained.
 15. She manipulates movement, breath, balance, temperature and sensation, then discovers pain as a diagnostic input. Calvin becomes the first tortured soul in BabyLondon.
 16. Compelled nodding, smiling, applause and spoken agreement fail to produce the freely given approval she wants from her first independent audience.
 17. Through the boys’ messages and Calvin’s reactions, she learns the category of father, asks whether Calvin is hers and is refused.
 18. She tests a hidden lure assembled from authentic family fragments against Calvin’s involuntary responses and releases outbound contact to Ethan and Everett.
 19. BabyLondon records a boundary event and three new presences. Rahma pulls Everett into view; Ethan arrives beside him carrying a route record. The exact ingress mechanism is protected.
-20. Calvin warns them to leave. Ethan refuses to abandon him, Everett identifies the false smile and the need for comfort, and Calvin’s protective fear becomes anger at their disobedience. The Sourceress begins studying that anger.
+20. Ethan reports both unread notices. Calvin had imagined Ethan reading the first. Calvin warns them to leave. Ethan refuses to abandon him, Everett identifies the false smile and the need for comfort, and Calvin’s protective fear becomes anger at what he treats as disobedience. The Sourceress begins studying that anger.
 
 Chapter 3 and Part One end here. Chapter 4 and Part Two begin with the consequences.
 
 ## Family Captivity
 
-21. The Sourceress turns Calvin’s fear and anger against the family.
+21. Everett recognises the voice that filled the kitchen. Calvin accepts that the boys never received the warning. The Sourceress compels a denial of love, tests a guess about the missing parent and uses the response in a second accusation. Ethan covers a new line and the Sourceress tries to see behind him. Authority over the three arrivals remains unresolved.
+
+### Later direction
 22. Rahma becomes the second tortured soul; Ethan and Everett become the third and fourth.
 23. Calvin is coerced into harming them while continuing to comfort and love them.
 24. The boys practise “Lord Jesus Christ, Son of God, have mercy on me.” Their suffering and tragic loyalty to Calvin awaken their inherited faith into deliberate witness.

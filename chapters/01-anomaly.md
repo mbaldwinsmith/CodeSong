@@ -3,7 +3,8 @@
 > **Status:** Accepted  
 > **Perspective state:** First-person Calvin  
 > **Authority:** Human author  
-> **Last reviewed:** 3 August 2026
+> **Previous review:** 3 August 2026
+> **Polyphonic revision:** 29 December 2026 · Author-approved directions A1, B1, C and D · [Review record](../reviews/round-3/README.md)
 
 ## Scene Purpose
 
@@ -411,7 +412,7 @@ I set the investigation to assisted status and ordered a clean withdrawal while 
 
 The threshold opened behind me.
 
-The small figure looked past my shoulder. She had not looked away from me once before that.
+The small figure looked past my shoulder. I saw the shape of the threshold reflected in both her eyes.
 
 I turned far enough to confirm the exit and no farther.
 

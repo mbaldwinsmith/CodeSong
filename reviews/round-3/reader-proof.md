@@ -1,0 +1,1 @@
+The edit resolves my concern. The raised finger now prompts Calvin’s memory of the closing hand without implying the two gestures were identical. The wall keeps the memory anchored in Chapter 1. Scores remain unchanged at 9/10 overall and 9/10 for each chapter.

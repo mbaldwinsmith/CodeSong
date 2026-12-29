@@ -3,7 +3,8 @@
 > **Status:** Accepted<br>
 > **Perspective state:** Initial estrangement -> compromised Calvin  
 > **Authority:** Human author<br>
-> **Last reviewed:** 4 August 2026
+> **Previous review:** 4 August 2026
+> **Polyphonic revision:** 29 December 2026 · Author-approved directions A1, B1, C and D · [Review record](../reviews/round-3/README.md)
 
 ## Scene Purpose
 
@@ -129,7 +130,7 @@ The back wall opened onto the avenue leading to the pyramid.
 
 She tipped her head. Gravity tipped with it.
 
-My chair slid a few centimetres towards the avenue. Calvin's feet planted themselves to arrest the movement. That was useful information: she wanted me upright. I tried to bend one knee. His body remained braced.
+My chair slid a few centimetres towards the avenue. Calvin's feet planted themselves to arrest the movement. I tried to draw one foot back under the seat. His heel stayed pressed to the floor.
 
 The desk, chair and walls travelled towards the pyramid without crossing the space between. Or the pyramid approached. Or some central classification changed and required the scenery to catch up. I watched for a transition point and found none.
 
@@ -203,29 +204,21 @@ She copied it perfectly.
 
 “It is happening.”
 
-She warmed one side of my face and cooled the other. She changed the level of the floor beneath my feet without changing its appearance. Calvin leaned. I corrected in a body that would not take the correction from me.
-
-`HOW DO YOU KNOW WHICH WAY IS DOWN?`
-
-“I fall towards it.”
-
-The floor tilted farther.
-
-Calvin did not fall. His body bent at an impossible angle and held.
+The floor tilted under my feet. Calvin leaned. I went on falling inside him.
 
 The Sourceress crouched until her face aligned with mine.
 
-`YOU ARE STILL FALLING.`
+`YOU HAVE STOPPED.`
 
-“Yes.”
+“Tell my stomach.”
 
-`BUT YOU HAVE STOPPED.`
+She looked down at it.
 
-“People are inconvenient.”
+“People are inconvenient,” I said.
 
 She smiled as though that might be praise.
 
-The floor levelled. She adjusted warmth, balance, breath and heartbeat one at a time. Each change was small. Each question followed the previous answer exactly. I recognised the method.
+The floor levelled. One cheek went hot, the other cold. She waited for me to tell her which was which.
 
 I answered with procedure where I could and silence where procedure would teach her too much. I lied twice. The first lie made her repeat the test. The second made her look at my pulse instead of my mouth.
 
@@ -298,7 +291,7 @@ I brought my breathing down one count at a time.
 
 “Yes.”
 
-She touched her own left hand. Nothing happened. She spread two fingers a little farther apart, frowned, then looked back at mine.
+She touched her own left hand. The fingers stayed loose. She spread two fingers a little farther apart, frowned, then looked back at mine.
 
 `WHY NOT SOURCERESS?`
 
@@ -468,7 +461,7 @@ She replayed Ethan's `HARD STOP` and Everett's correction beneath it.
 
 `THEY TELL YOU WHAT TO DO.`
 
-“Families are administratively untidy.”
+I let her have that one.
 
 `WHAT IS SONS?`
 
@@ -605,7 +598,7 @@ The sentences went away for a while.
 
 Thought did not. Witness did not. Only the orderly shape I would have given them to make either manageable.
 
-Calvin remained in the chair.
+Calvin was still on his feet.
 
 The Sourceress asked.
 
@@ -813,7 +806,7 @@ Both boys moved towards me.
 
 They stopped.
 
-The first instruction anybody had freely obeyed in BabyLondon.
+For one glorious second I thought someone in BabyLondon had done as I asked of their own free will.
 
 Relief broke so sharply that the Sourceress turned to examine it.
 

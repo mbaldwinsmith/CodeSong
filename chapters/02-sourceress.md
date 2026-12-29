@@ -3,7 +3,8 @@
 > **Status:** Accepted  
 > **Perspective state:** First-person Calvin → initial estrangement  
 > **Authority:** Human author  
-> **Last reviewed:** 3 August 2026
+> **Previous review:** 3 August 2026
+> **Polyphonic revision:** 29 December 2026 · Author-approved directions A1, B1, C and D · [Review record](../reviews/round-3/README.md)
 
 ## Scene Purpose
 
@@ -152,7 +153,7 @@ ACTIVE ADMINISTRATORS: 2
 
 I read it twice.
 
-One would be me. The other should have been the central custodian that enforced quarantine while an investigating officer retained authority. Automated custodians did not normally count as active administrators, but abnormal incidents are where normally goes to ask for a chair.
+One would be me. The other should have been the central custodian that enforced quarantine while an investigating officer retained authority. I checked the duty roster. The custodian was running unattended, as usual. It shouldn't have counted.
 
 “Identify both.”
 

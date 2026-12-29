@@ -54,7 +54,7 @@ Questions belong here when answering them would materially affect the story. Unk
 
 ## Plot Causality
 
-- What did each boy receive of the stay-home warning, and what can Calvin verify?
+- How can Calvin acknowledge blaming the boys for a warning neither could read when they cannot verify who is speaking?
 - At what point does recruitment for BabyLondon begin, and what makes people consent to enter?
 - What brings Ethan, Everett and Mira into deliberate musical collaboration?
 - What changes the attempted tribute song into genuine music?

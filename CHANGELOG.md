@@ -4,6 +4,11 @@ All notable structural and canonical changes to the CodeSong project should be r
 
 ## Unreleased
 
+### 29 December 2026 · Polyphonic Review
+
+- Revised Chapters 1–4 on the review branch. The narrow forensic exception, the two unread notices and the Sourceress’s test of a guess now appear in the action.
+- Recorded [D-027](DECISIONS.md) and the [new panel's readings](reviews/round-2/README.md). The next scene remains an outline.
+
 ### Added
 
 - Chapter 4, “The People Who Came”, as accepted working canon, with Everett seventeen and Ethan fifteen.

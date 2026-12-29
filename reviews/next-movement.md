@@ -1,6 +1,6 @@
 # The scene after the raised finger
 
-Planning only · Three alternatives for Chapter 5 · No chapter text or new canon
+Direction 1 selected by the author · Planning only · Drafting awaits approval. Under A1 neither warning opened. Everett identified the voice at the end of the lure. The family now knows those facts. Leave room for what the boys made of them.
 
 ## What would count as contact?
 
@@ -11,7 +11,7 @@ Ethan has already given his father permission to withhold an answer. Calvin has 
 1. Begin in the existing pause. Ethan wants to compare his first saved route with the altered one. Everett has just watched the city reuse his words. He wants to know what his brother will disclose by looking.
 2. Give Calvin a chance to acknowledge the rebuke. One boy cannot stay to hear the whole attempt. The other wants to believe it. Do not require either boy to reassure him.
 3. Let Rahma move away from a familiar gesture that now alarms her. Someone gives up a better view or a useful position to make room for her. No further injury.
-4. Separate what Ethan remembers seeing from what reopening the record would demonstrate. He and Everett can compare what arrived at home without putting the route back on display. Use the approved warning history here.
+4. Separate what Ethan remembers seeing from what reopening the record would demonstrate. He and Everett can compare what arrived at home without putting the route back on display. Move beyond the notices to what the boys decided to do about them.
 5. Allow the Sourceress a limited prediction about the brothers based on Calvin's conduct. Let it fail. She can observe their different choices without settling whether she can direct their bodies.
 6. End when the family makes one consequential decision without a verified instruction from Dad. One possibility is withholding the original copy even from him. Their gain is a surviving piece of private knowledge. Its cost is that Calvin must tolerate being excluded from a decision he believes he should make.
 

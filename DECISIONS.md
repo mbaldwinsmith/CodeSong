@@ -2,7 +2,7 @@
 
 > **Status:** In development  
 > **Authority:** Human author  
-> **Last reviewed:** 26 September 2026
+> **Last reviewed:** 29 December 2026 (opening continuity)
 
 This document records accepted creative and process decisions so that agents do not repeatedly reopen them.
 
@@ -274,3 +274,13 @@ This document records accepted creative and process decisions so that agents do 
 **Consequences:** Preserve the distinction between authentic feeling and compelled speech. The boys' love must coexist with fear, anger and hurt; it is not automatic acquiescence. Do not treat the unresolved authority field as proof of control.
 
 **Related files:** `chapters/04-the-people-who-came.md`, `STYLE.md`, `characters/ethan-trent.md`, `characters/everett-trent.md`.
+
+### D-027 · The Polyphonic Review, 29 December 2026
+
+**Status** Author approved the revision directions A1, B1, C and D and the first outline. The revised wording is on the review branch. Chapter 5 drafting awaits separate approval.
+
+The boys received notices of Calvin’s two attempts to warn them. Neither opened. Calvin’s picture of Ethan reading the message is wishful thinking. His blame for ignoring it is unfair even though the boys do subsequently refuse to leave him. Everett recognises the Sourceress by the way the end of the lure sounded throughout the kitchen.
+
+The Sourceress tests a guess about bereavement. Her observation of grief gives her no general access to private history. The forensic exception in D-017 now appears on the page. A falsely attributed use of an existing permission need not register as a change of permission. Preserve the distinction between a genuine reaction, an inference and proof.
+
+[Keep the record closed](reviews/next-movement.md) is the selected direction. No new authority over the arrivals has been established.

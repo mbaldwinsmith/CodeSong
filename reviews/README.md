@@ -1,5 +1,11 @@
 # CodeSong · The Polyphonic Review
 
+**[Latest readings and revision notes](round-3/README.md)** · [First revision](round-2/README.md) · [Approved choices](../DECISIONS.md)
+
+The author chose A1, B1, C, D and the first outline. Chapters 1–4 have been revised on this branch. Chapter 5 is awaiting permission to draft.
+
+## Historical baseline
+
 29 December 2026 · Round one · [Manuscript snapshot](https://github.com/mbaldwinsmith/CodeSong/tree/7853651ec60163a79a73d626df59b03a169c7295/chapters)
 
 **The opening's strongest turn is the moment Everett reads his father more accurately than the audit can.** He recognises both the real anger and the forced accusation. The next revision should help readers see what evidence he has and what remains an act of trust.
